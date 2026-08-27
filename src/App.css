@@ -1,0 +1,59 @@
+.panel-page {
+  padding: 40px 24px 56px;
+  text-align: left;
+}
+
+.panel-page h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.panel-form {
+  display: grid;
+  gap: 18px;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.panel-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+.panel-form input,
+.panel-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--bg);
+}
+
+.panel-form textarea {
+  resize: vertical;
+}
+
+.panel-form button {
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 18px;
+  font: inherit;
+  color: #fff;
+  background: var(--accent);
+  cursor: pointer;
+}
+
+.panel-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.panel-message {
+  text-align: center;
+  color: var(--text-h);
+}
